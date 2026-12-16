@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "751d83195f1ba5632ea0740d2ee428831defa551d4f292b046661251a4c406b6",
-      "source": {
-        "revision": "5e4452f3309d30e7c2b854d3e05a5de0b6cd8105",
-        "path": "README.md",
-        "sha256": "b1abe6898d048a5c7b5b72d7942c2121f6f18fbe3efff7705a6c9b2a2591f2c7",
-        "authors": [
-          "Eyal Ackerman",
-          "Oswin Aichholzer",
-          "Balázs Keszegh"
-        ],
-        "locator": "Problem 66, Partial and Related Results, improved upper bound",
-        "prior_credit": "Ackerman, Aichholzer and Keszegh obtain this bound by subdivision and computer-assisted order type extension. TOPP reports its leading coefficient."
-      },
       "reading": {
         "en": {
           "statement": "Prove that some absolute integer $C\\ge 0$ satisfies $12\\rho(n)\\le 5n+C$ for every $n\\ge 3$.",
@@ -37,7 +23,45 @@
           "title": "点集最小反角数的十二分之五上界",
           "value": "同一个加法常数适用于所有规模和点的摆放方式。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At three points the minimum is zero. The successor wraps around, so both turns incident to the closing edge are counted. General position rules out contacts of a vertex with a nonincident edge.",
+        "correspondence": {
+          "conclusion": "Prove that some absolute integer $C\\ge 0$ satisfies $12\\rho(n)\\le 5n+C$ for every $n\\ge 3$.",
+          "correspondence": "In Theorem 2, subtract two from the point count, divide by twelve, round down, multiply by five and add four. Multiplying this bound by twelve gives at most five times the original count plus forty-eight. The constant is uniform.",
+          "definitions": "A permutation gives the polygon in cyclic order. Disjoint open edges suffice by general position. The signed area has the sign of the orientation. A turn of opposite sign is reflex. Reversing the order reverses both signs. An upper bound gives one admissible order for every placement.",
+          "hypotheses": "Let $S$ consist of $n\\ge 3$ distinct points of the real plane with no three collinear. A polygonalization is a simple closed polygon visiting each point exactly once and no others as vertices. A reflex vertex has interior angle greater than $\\pi$. Let $\\rho(S)$ minimize the number of reflex vertices over these polygons and $\\rho(n)$ maximize this minimum over all such sets.",
+          "reviewer": "site-review-dXDnMxhhI7ASpK6pSmBXJe8VBK-0nXpWMnj-TltwGXw",
+          "scope": "A bound with a single additive constant after clearing the denominator is equivalent to the upper estimate. Finitely many exceptional small sizes can be covered by increasing that constant since a polygon uses at most n reflex vertices.",
+          "source_statement": "Prove that some absolute integer $C\\ge 0$ satisfies $12\\rho(n)\\le 5n+C$ for every $n\\ge 3$."
+        },
+        "dependencies": "Real coordinates, open segments, permutations and the signed shoelace sum.",
+        "domains": "Finite sets of at least three points in the real plane, with injective labels and nonzero determinants for all distinct triples.",
+        "evidence": {
+          "audit_sha256": "b8695ce32e243c577e2f46ad6a455556e04684d513a7a65d0048b053127660e3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3f38f3a0be2ee53698797dd6791c4469f57e6ea28231ad7e418cd0c7c1da94d5"
+        },
+        "nonvacuity": "Distinct points on a parabola give examples at every size. Radial order about a generic interior point gives a simple polygon since the successive angular gaps are below a half turn.",
+        "preparer": "site-publication-5e4452f3309d30e7c2b854d3e05a5de0b6cd8105",
+        "reviewer": "site-review-dXDnMxhhI7ASpK6pSmBXJe8VBK-0nXpWMnj-TltwGXw",
+        "source_sha256": "b1abe6898d048a5c7b5b72d7942c2121f6f18fbe3efff7705a6c9b2a2591f2c7",
+        "target_digest": "751d83195f1ba5632ea0740d2ee428831defa551d4f292b046661251a4c406b6"
+      },
+      "source": {
+        "authors": [
+          "Eyal Ackerman",
+          "Oswin Aichholzer",
+          "Balázs Keszegh"
+        ],
+        "locator": "Problem 66, Partial and Related Results, improved upper bound",
+        "path": "README.md",
+        "prior_credit": "Ackerman, Aichholzer and Keszegh obtain this bound by subdivision and computer-assisted order type extension. TOPP reports its leading coefficient.",
+        "revision": "5e4452f3309d30e7c2b854d3e05a5de0b6cd8105",
+        "sha256": "b1abe6898d048a5c7b5b72d7942c2121f6f18fbe3efff7705a6c9b2a2591f2c7"
+      },
+      "state": "ready",
+      "target_digest": "751d83195f1ba5632ea0740d2ee428831defa551d4f292b046661251a4c406b6"
     }
   }
 }
