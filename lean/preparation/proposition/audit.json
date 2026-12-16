@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "三角形无需任何反角，满足改进界的起始条件。",
+      "clause": "upper",
+      "conclusion": "保证存在具有指定数量以内反角的多边形化。",
+      "definitions": "可行排列构成简单多边形，按转向和面积符号数反角。",
+      "dependencies": "会议版第三页推论八结合第一页面上的定理二。",
+      "hypotheses": "输入仍为至少三点、实坐标且无三点共线的集合。",
+      "nonvacuity": "后续论文的细分构造给出满足条件的具体排列。",
+      "quantifiers": "每个规模先取上界整数，再覆盖该规模的所有点列。",
+      "scope_and_credit": "此项只提取数值上界，未把算法运行时间列入命题。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "小数只是近似展示，不能用四位小数作精确系数。",
+      "clause": "ratio",
+      "conclusion": "该系数精确保留原文十二分之五的主项。",
+      "definitions": "将整个不等式乘十二后斜率分子为五。",
+      "dependencies": "会议版定理二连同十三点的序型扩张给出依据。",
+      "hypotheses": "反角数非负且为整数，分母十二严格为正。",
+      "nonvacuity": "原式先下取整再乘五加四，放宽后满足所给比例。",
+      "quantifiers": "每个可用整数界都须与该规模的线性式进行比较。",
+      "scope_and_credit": "该项独立于先前二分之一的上界，增长率更低。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "原定理所给加四项乘十二至多增加四十八。",
+      "clause": "constant",
+      "conclusion": "余项不允许随点数或点集坐标增长。",
+      "definitions": "该常数吸收乘十二后的有界余项及舍入误差。",
+      "dependencies": "会议版的显式式子足够推出此统一结论。",
+      "hypotheses": "有限个初始规模可以用增大一个常数的方式覆盖。",
+      "nonvacuity": "直接取四十八即可满足线性式的常数要求。",
+      "quantifiers": "存在一个非负整数，对全部至少三点的规模同时适用。",
+      "scope_and_credit": "只主张常数存在，不主张四十八为最小可能值。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3f38f3a0be2ee53698797dd6791c4469f57e6ea28231ad7e418cd0c7c1da94d5",
+  "repository": "lean4human/L4H-20261216-170525-82F7-FiveTwelfthsUpperBoundOnPointSetReflexivity",
+  "reviewer_operation": "site-review-dXDnMxhhI7ASpK6pSmBXJe8VBK-0nXpWMnj-TltwGXw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原文列出改进的渐近上界。整数不等式乘以十二消去分母，常数放在所有规模之外。每个规模可选不同整数界，但该界须同时作用于每一组一般位置点。会议版给出的具体上界蕴含这一结论。",
+  "source_digest": "b1abe6898d048a5c7b5b72d7942c2121f6f18fbe3efff7705a6c9b2a2591f2c7",
+  "target_id": "proposition"
+}
