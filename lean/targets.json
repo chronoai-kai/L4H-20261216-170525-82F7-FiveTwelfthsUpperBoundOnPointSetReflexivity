@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-170525-82F7-FiveTwelfthsUpperBoundOnPointSetReflexivity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "751d83195f1ba5632ea0740d2ee428831defa551d4f292b046661251a4c406b6",
+      "source": {
+        "revision": "5e4452f3309d30e7c2b854d3e05a5de0b6cd8105",
+        "path": "README.md",
+        "sha256": "b1abe6898d048a5c7b5b72d7942c2121f6f18fbe3efff7705a6c9b2a2591f2c7",
+        "authors": [
+          "Eyal Ackerman",
+          "Oswin Aichholzer",
+          "Balázs Keszegh"
+        ],
+        "locator": "Problem 66, Partial and Related Results, improved upper bound",
+        "prior_credit": "Ackerman, Aichholzer and Keszegh obtain this bound by subdivision and computer-assisted order type extension. TOPP reports its leading coefficient."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that some absolute integer $C\\ge 0$ satisfies $12\\rho(n)\\le 5n+C$ for every $n\\ge 3$.",
+          "title": "The five twelfths upper bound for point set reflexivity",
+          "value": "The same additive constant works for every size and placement."
+        },
+        "zh": {
+          "statement": "证明存在绝对非负整数 $C$，使所有 $n\\ge 3$ 都满足 $12\\rho(n)\\le 5n+C$。",
+          "title": "点集最小反角数的十二分之五上界",
+          "value": "同一个加法常数适用于所有规模和点的摆放方式。"
+        }
+      }
+    }
+  }
 }
